@@ -11,7 +11,7 @@
 - Enhance customer experience with easy checkout process
 - Support multiple user roles with appropriate permissions
 
----
+----
 
 ## 👤 Author Information
 
