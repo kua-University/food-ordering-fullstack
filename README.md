@@ -17,8 +17,8 @@
 
 | Field | Details |
 |-------|---------|
-| **Name** | AWET TEKLAY |
-| **ID** | ugr/187896/16 |
+| **Name** | samuel gebreslasse|
+| **ID** | ugr/189955/16 |
 | **Department** | Software Engineering |
 | **University** | Mekelle University, Faculty of Computing |
 | **Course** | Software Architecture and Design |
@@ -472,8 +472,8 @@ This project is submitted as part of academic requirements for **Mekelle Univers
 
 | Field | Information |
 |-------|-------------|
-| **Name** | AWET TEKLAY |
-| **Student ID** | ugr/187896/16 |
+| **Name** | samuel gebreslasse|
+| **Student ID** | ugr/189955/16 |
 | **University** | Mekelle University |
 | **Department** | Software Engineering |
 
